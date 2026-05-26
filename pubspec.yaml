@@ -1,5 +1,5 @@
 name: explicit_imports
-version: 1.0.4
+version: 1.0.5
 description: Dart analyzer lint plugin that enforces using explicit imports with "show" or "as".
 repository: https://github.com/fermi-ad/dart-explicit-imports
 
@@ -15,12 +15,12 @@ environment:
 
 dependencies:
   analysis_server_plugin: ^0.3.4
-  analyzer_plugin: ^0.13.11
-  analyzer: ^9.0.0
+  analyzer_plugin: ^0.14.9
+  analyzer: ^13.0.0
 
 dev_dependencies:
   lints: ^6.0.0
-  analyzer_testing: ^0.1.7
+  analyzer_testing: ^0.2.6
   test_reflective_loader: ^0.4.0
   dart_pre_commit: ^6.1.0
 
