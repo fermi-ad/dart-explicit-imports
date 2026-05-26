@@ -2,9 +2,9 @@ name: Dart CI
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   pull_request:
-    branches: [ main ]
+    branches: [main]
 
 jobs:
   test:
@@ -16,7 +16,7 @@ jobs:
 
     strategy:
       matrix:
-        sdk: [3.10.0, 3.10.9, stable]
+        sdk: [3.12.0, stable]
 
     steps:
       - uses: actions/checkout@v4
@@ -35,11 +35,11 @@ jobs:
         run: dart analyze --fatal-infos
 
       - name: Run tests
-        if: matrix.sdk != '3.10.0'
+        if: matrix.sdk != '3.12.0'
         run: dart test
 
       - name: Run tests with coverage
-        if: matrix.sdk == '3.10.0'
+        if: matrix.sdk == '3.12.0'
         run: |
           dart pub global activate coverage
           dart test --coverage=coverage
@@ -50,9 +50,9 @@ jobs:
           --report-on=lib \
           --base-directory=$(pwd)
 
-      - name: Generate coverage report 
+      - name: Generate coverage report
         uses: fermi-ad/code-coverage-reporter@v1.1.2
-        if: matrix.sdk == '3.10.0'
+        if: matrix.sdk == '3.12.0'
         with:
           include_pattern: ^.*\.dart$
           exclude_pattern: test/|\.dart_tool/|tool/
