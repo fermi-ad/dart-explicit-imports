@@ -1,3 +1,7 @@
+# 2.0.0
+
+* Update Dart SDK specification and dependency versions, including major version updates
+
 # 1.0.4
 
 * Fixed bug where the explicit_package_imports rule would erroneously lint the flutter_test package.
