@@ -16,10 +16,9 @@ abstract class _ExplicitImportsBaseRule extends AnalysisRule {
   _ExplicitImportsBaseRule({
     required final LintCode code,
     required super.description,
-    required final ImportFilter appliesTo,
+    required this._appliesTo,
   }) : _code = code,
-       _appliesTo = appliesTo,
-       super(name: code.name);
+       super(name: code.lowerCaseName);
 
   @override
   LintCode get diagnosticCode => _code;
