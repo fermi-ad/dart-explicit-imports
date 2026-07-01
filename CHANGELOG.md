@@ -1,6 +1,10 @@
+# 2.1.0
+
+* Relax some dependencies.
+
 # 2.0.0
 
-* Update Dart SDK specification and dependency versions, including major version updates
+* Update Dart SDK specification and dependency versions, including major version updates.
 
 # 1.0.4
 
